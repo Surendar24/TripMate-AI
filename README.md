@@ -8,6 +8,12 @@ Key ideas:
 - Input guardrails to validate user requests
 - Human-in-the-loop approval for generated plans
 
+Architecture
+
+The request flows through an input guardrail, a supervisor that picks the specialist agents, a shared state, a human approval step, and a final response agent. Conversation state is saved to PostgreSQL.
+
+![Agentic pipeline architecture](imgs/Screenshot%202026-12-07%20211532.png)
+
 Contents
 - `app.py`: FastAPI web frontend and API endpoints
 - `backend.py`: core agent orchestration / travel-planner logic
